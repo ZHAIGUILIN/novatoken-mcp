@@ -1,0 +1,33 @@
+{
+  "name": "novatoken-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for NovaToken — one key for DeepSeek, Kimi, Qwen and GLM models, callable from Claude Code, Cursor and any MCP client.",
+  "type": "module",
+  "bin": {
+    "novatoken-mcp": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "novatoken",
+    "deepseek",
+    "kimi",
+    "glm",
+    "qwen",
+    "llm",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZHAIGUILIN/novatoken-mcp"
+  }
+}

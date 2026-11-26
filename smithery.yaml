@@ -1,0 +1,25 @@
+# Smithery configuration for novatoken-mcp
+# https://smithery.ai/docs/build/project-config
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - novatokenApiKey
+    properties:
+      novatokenApiKey:
+        type: string
+        description: "Your NovaToken API key (sk-...). Get one at https://api.novatoken.dev/keys — $1 free trial, $5 minimum, card payment."
+      defaultModel:
+        type: string
+        description: "Optional default model id, e.g. deepseek-ai/DeepSeek-V4-Flash or auto."
+        default: "auto"
+  commandFunction: |
+    (config) => ({
+      command: "node",
+      args: ["index.js"],
+      env: {
+        NOVATOKEN_API_KEY: config.novatokenApiKey,
+        NOVATOKEN_MODEL: config.defaultModel || "auto"
+      }
+    })
