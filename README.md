@@ -1,8 +1,12 @@
-# novatoken-mcp
+# NovaToken MCP Server
 
-MCP server for [NovaToken](https://novatoken.dev) — one API key for **DeepSeek, Kimi, Qwen and GLM** models, callable from Claude Code, Claude Desktop, Cursor, Cline, Windsurf or any MCP client.
+[![npm version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/ZHAIGUILIN/novatoken-mcp) [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+MCP server for [NovaToken](https://novatoken.dev) — a unified **DeepSeek API, Kimi API, Qwen API and GLM API** through one OpenAI-compatible key, callable from Claude Code, Claude Desktop, Cursor, Cline, Windsurf or any MCP client. Pay by credit card in USD — **no Chinese phone number or Alipay required**.
 
 No dependencies. Node 18+. Works over stdio.
+
+> **Why NovaToken?** One key and one endpoint for four Chinese LLM families, billed per actual model with no routing fee. $1 free on signup, $5 usage packs, no subscription, balance never expires. [Compare with OpenRouter →](https://novatoken.dev/nova-token-vs-openrouter)
 
 ## Why
 
